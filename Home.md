@@ -2,9 +2,21 @@
   <a align="center" href="https://themekit.io" target="_blank"><img src="https://themekit.io/assets/ThemeKit.png" width="350px" height="350px"></a>
 </p>
 
-# ThemeKit
+# ThemeKit Wiki
 
-The Unified MacOS Themeing Platform.
+The Official Wiki for ThemeKit
+
+## Table of Contents
+
+
+* [What is ThemeKit](https://github.com/ThemeKitApp/ThemeKit/wiki)
+* [Getting Started](https://github.com/ThemeKitApp/ThemeKit/wiki/Setup-and-Usage#getting-started)
+  * [Installation](https://github.com/ThemeKitApp/ThemeKit/wiki/Setup-and-Usage#getting-started)
+  * [Before You Run](https://github.com/ThemeKitApp/ThemeKit/wiki/Setup-and-Usage#before-running-themekit-important)
+  * [Adding Themes](https://github.com/ThemeKitApp/ThemeKit/wiki/Setup-and-Usage#adding-themes)
+* [Themes](https://github.com/ThemeKitApp/ThemeKit/wiki/Themes)
+  * [Bundling a Theme](https://github.com/ThemeKitApp/ThemeKit/wiki/Themes#bundling-a-theme)
+  * [Stock/Common App Bundle IDs](https://github.com/ThemeKitApp/ThemeKit/wiki/Themes#bundle-identifiers)
 
 # What is ThemeKit?
 
@@ -29,16 +41,4 @@ ThemeKit requires SIP (System Integrity Protection) to be disabled to theme icon
 On macOS Catalina, new methods prevented ThemeKit from working properly with just SIP disabled. This is because a new read only partition was added to Catalina called /System which cannot be modified. This requires us to remount it as read write, something similar to jailbreaking on iOS. This can be done by running ```sudo remount -uw /``` followed by your password. This is only temporary as it will be reset to read write upon boot, so this command can be run only when you need to change a theme after reboot. 
 
 Any system apps, as well as user apps installed via a .pkg usually have read/write permissions disabled. In order for ThemeKit to apply icons this must be set to enabled. Once a theme has been applied, it can be disabled again, although will require these steps to be repeated when changing, applying or removing a theme. 
-
-Table of Contents
-=================
-
-* [What is ThemeKit](https://github.com/ThemeKitApp/ThemeKit/wiki)
-* [Getting Started](https://github.com/ThemeKitApp/ThemeKit/wiki/Setup-and-Usage#getting-started)
-  * [Installation](https://github.com/ThemeKitApp/ThemeKit/wiki/Setup-and-Usage#getting-started)
-  * [Before You Run](https://github.com/ThemeKitApp/ThemeKit/wiki/Setup-and-Usage#before-running-themekit-important)
-  * [Adding Themes](https://github.com/ThemeKitApp/ThemeKit/wiki/Setup-and-Usage#adding-themes)
-* [Themes](https://github.com/ThemeKitApp/ThemeKit/wiki/Themes)
-  * [Bundling a Theme](https://github.com/ThemeKitApp/ThemeKit/wiki/Themes#bundling-a-theme)
-  * [Stock/Common App Bundle IDs](https://github.com/ThemeKitApp/ThemeKit/wiki/Themes#bundle-identifiers)
 
