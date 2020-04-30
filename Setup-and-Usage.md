@@ -1,5 +1,3 @@
-# Installation
-
 ### Getting Started
 
 First, visit [the Releases page](https://github.com/MTACS/ThemeKit/releases) to get the latest version of ThemeKit.
