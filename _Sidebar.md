@@ -1,6 +1,7 @@
 Table of Contents
 =================
 
+* [What is ThemeKit](https://github.com/ThemeKitApp/ThemeKit/wiki)
 * [Getting Started](https://github.com/ThemeKitApp/ThemeKit/wiki/Setup-and-Usage#getting-started)
   * [Installation](https://github.com/ThemeKitApp/ThemeKit/wiki/Setup-and-Usage#getting-started)
   * [Before You Run](https://github.com/ThemeKitApp/ThemeKit/wiki/Setup-and-Usage#before-running-themekit-important)
