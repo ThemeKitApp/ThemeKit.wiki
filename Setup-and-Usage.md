@@ -1,9 +1,9 @@
-### Getting Started
+# Getting Started
 
 First, visit [the Releases page](https://github.com/MTACS/ThemeKit/releases) to get the latest version of ThemeKit.
 
 
-#### Before Running ThemeKit (Important):
+### Before Running ThemeKit (Important):
 
 First you must disable SIP. This is required since we are temporarily modifying system files and in order to have access to their asset metadata we must unlock SIP or macOS complains. *Re-enabling SIP will mess up your setup and themes so you should revert any theme changes before re-enabling!*
 
