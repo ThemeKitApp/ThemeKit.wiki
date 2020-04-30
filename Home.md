@@ -17,7 +17,7 @@ The Official Wiki for ThemeKit
 * [Themes](https://github.com/ThemeKitApp/ThemeKit/wiki/Themes)
   * [Bundling a Theme](https://github.com/ThemeKitApp/ThemeKit/wiki/Themes#bundling-a-theme)
   * [Stock/Common App Bundle IDs](https://github.com/ThemeKitApp/ThemeKit/wiki/Themes#bundle-identifiers)
-* [Troubleshooting]()
+* [Troubleshooting](https://github.com/ThemeKitApp/ThemeKit/wiki/Troubleshooting)
 
 # What is ThemeKit?
 
