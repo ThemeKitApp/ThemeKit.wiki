@@ -7,13 +7,7 @@ First, visit [the Releases page](https://github.com/MTACS/ThemeKit/releases) to 
 
 First you must disable SIP. This is required since we are temporarily modifying system files and in order to have access to their asset metadata we must unlock SIP or macOS complains. *Re-enabling SIP will mess up your setup and themes so you should revert any theme changes before re-enabling!*
 
-If you are on Catalina (10.15+) you must run `sudo mount -uw /` after disabling SIP and rebooting.
 
-Next run:
-
-```
-chmod -R 757 /System/Applications/
-chmod -R 757 /Applications/
 ```
 
 You are now ready to run ThemeKit and start applying themes!
